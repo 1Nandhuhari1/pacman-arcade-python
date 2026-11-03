@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging / archives
+*.zip
+*.tar.gz
+
+# IDE / Editor configurations
+.vscode/
+*.code-workspace
+.idea/
+
+# Operating System temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Secrets / credentials
+*.pem
+*.key
+*.env
+service_account.json
